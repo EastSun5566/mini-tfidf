@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "fix": "deno lint --fix && deno fmt",
+    "test": "deno test"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
