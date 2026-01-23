@@ -1,6 +1,6 @@
 # Mini TF-IDF
 
-A minimal, dependency-free TF-IDF implementation using BM25 weighting
+A minimal, dependency-free TF-IDF implementation using [BM25](https://en.wikipedia.org/wiki/Okapi_BM25) weighting
 
 ## Usage
 
@@ -28,3 +28,7 @@ tfidf.similarity("doc1", "doc3");
 // Add documents dynamically
 tfidf.add("doc4", "Another document about foxes");
 ```
+
+## References
+
+- <https://github.com/kerryrodden/tiny-tfidf>
